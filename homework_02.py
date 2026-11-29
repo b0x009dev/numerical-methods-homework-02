@@ -37,6 +37,7 @@ plt.ylabel("y")
 plt.title("Отделение корня")
 plt.grid()
 plt.legend()
+print()
 plt.show()
 
 # %%
@@ -80,6 +81,7 @@ plt.ylabel("y")
 plt.title("Первые два деления")
 plt.grid()
 plt.legend()
+print()
 plt.show()
 
 # %%
@@ -112,6 +114,7 @@ plt.ylabel("y")
 plt.title("Простая итерация")
 plt.grid()
 plt.legend()
+print()
 plt.show()
 
 # %%
@@ -144,6 +147,7 @@ plt.ylabel("y")
 plt.title("Первый шаг метода Ньютона")
 plt.grid()
 plt.legend()
+print()
 plt.show()
 
 # %%
@@ -175,6 +179,7 @@ plt.ylabel("y")
 plt.title("Первый шаг метода хорд")
 plt.grid()
 plt.legend()
+print()
 plt.show()
 
 # %%
@@ -211,6 +216,7 @@ plt.ylabel("y")
 plt.title("Первые два шага метода секущих")
 plt.grid()
 plt.legend()
+print()
 plt.show()
 
 # %%
@@ -247,6 +253,7 @@ plt.ylabel("y")
 plt.title("Первый шаг комбинированного метода")
 plt.grid()
 plt.legend()
+print()
 plt.show()
 
 # %%
